@@ -1,0 +1,33 @@
+name: flutter_performance
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http:
+  provider:
+  rive: ^0.13.20
+
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  integration_test:
+    sdk: flutter
+  
+flutter:
+  uses-material-design: true
+
+
+  assets:
+    - images/low-performance.png
+    - images/performance.png
+    - images/cat.gif
+    - images/global.png
